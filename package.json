@@ -1,0 +1,17 @@
+{
+  "name": "astro-leaflet-cycling-map",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "chart.js": "^4.6.2",
+    "leaflet": "^1.9.4",
+    "tailwindcss": "^4.3.5"
+  }
+}
