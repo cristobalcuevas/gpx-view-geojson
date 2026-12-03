@@ -1,5 +1,5 @@
 {
-  "name": "astro-leaflet-cycling-map",
+  "name": "cycling-map",
   "type": "module",
   "version": "1.0.0",
   "scripts": {

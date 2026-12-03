@@ -1,9 +1,7 @@
 ---
 import "../styles/global.css";
-import { injectSpeedInsights } from "@vercel/speed-insights";
+import SpeedInsights from '@vercel/speed-insights/astro';
 import Analytics from "@vercel/analytics/astro";
-
-injectSpeedInsights();
 ---
 
 <html lang="es">
@@ -16,6 +14,7 @@ injectSpeedInsights();
     />
     <title>Ruta ciclista con GeoJSON</title>
     <Analytics />
+    <SpeedInsights />
   </head>
   <body class="font-sans">
     <main class="m-6 w-auto">
