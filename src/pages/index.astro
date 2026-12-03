@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { injectSpeedInsights } from "@vercel/speed-insights";
+import Analytics from "@vercel/analytics/astro";
 
 injectSpeedInsights();
 ---
@@ -14,6 +15,7 @@ injectSpeedInsights();
       content="Mapa interactivo de la ruta ciclista"
     />
     <title>Ruta ciclista con GeoJSON</title>
+    <Analytics />
   </head>
   <body class="font-sans">
     <main class="m-6 w-auto">
